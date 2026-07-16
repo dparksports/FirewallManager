@@ -1,0 +1,15 @@
+<Window x:Class="FirewallManager.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:views="clr-namespace:FirewallManager.Views"
+        Title="Firewall Manager" Height="750" Width="1200"
+        WindowStartupLocation="CenterScreen"
+        Background="#1E1E1E">
+    <Window.Resources>
+        <Style TargetType="Window">
+            <Setter Property="FontFamily" Value="Segoe UI"/>
+        </Style>
+    </Window.Resources>
+
+    <views:FirewallSettingsView x:Name="FirewallView"/>
+</Window>
